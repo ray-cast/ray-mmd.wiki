@@ -1,5 +1,3 @@
-大纲
-----------
 - [1.0 简介](https://github.com/ray-cast/ray-mmd/wiki/1.0-%E7%AE%80%E4%BB%8B)
 - [2.0 目录结构](https://github.com/ray-cast/ray-mmd/wiki/2.0-%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)
 - [3.0 快速入门](https://github.com/ray-cast/ray-mmd/wiki/3.0-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)

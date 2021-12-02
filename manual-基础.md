@@ -1,3 +1,5 @@
+###### 　　[English](manual-basic) &nbsp; [中文文档](manual-基础)
+
 Ray-MMD 入门
 ------------
 Ray-MMD 是一个为 mikumikudance 开发的实时渲染， 该渲染主要围绕基于物理和高自由度而特别设计， 所以尽可能添加更多的参数用于微调效果，此文档假设你已经知道了mikumikudance和mikumikueffect的各版本号，其基本的操作，和一些基本的名词缩写，如缩写mikumikudance为MMD，缩写mikumikueffect为MME

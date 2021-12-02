@@ -1,4 +1,4 @@
-###### 　　[English](0.0-Getting-Started) &nbsp; [中文文档](0.0-入门)
+###### 　　[English](manual-basic) &nbsp; [中文文档](manual-基础)
 
 Ray-MMD is a real-time render effects library for mikumikudance.  Ray-MMD is specifically designed physics-based and high degrees of freedom, so as many parameters as possible are added to fine-tune the effects. This document assumes that you already know some of the basics of mikumikudance and mikumikueffect. In this document, MMD is short for mikumikudance and MME is short for mikumikueffect.
 

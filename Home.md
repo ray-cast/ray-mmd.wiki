@@ -17,10 +17,10 @@ Once you gained a basic understanding of Ray-MMD, you can try to create your own
 在wiki中，主要包含三部分内容：
 
 - 新手教程
-  - [入门教程](tutorial-basic-tutoria)
+  - [入门教程](tutorial-basic-tutorial)
   - 进阶教程
 - 用户手册
-  - [文件结构](0.0-Getting-Started)
+  - [基础](manual-basic)
   - 特效解释
   - [配置文件](1.0-config)
   - 全局设置

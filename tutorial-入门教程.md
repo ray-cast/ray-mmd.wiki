@@ -52,17 +52,17 @@ Ray-MMD 是一个为 MikuMikuDance开发的实时渲染特效工具集， 该渲
 | -------------------------------------- | ----- |
 | ray.x                                  | 渲染主体  |
 | ray_controller.pmx                     | 全局控制器 |
-| Skybox\Sky Hemisphere\Sky with box.pmx | 天空球   |
+| Skybox/Sky Hemisphere/Sky with box.pmx | 天空球   |
 
 由于Ray的抗锯齿及反射都会在MMD自带的抗锯齿和反射同时开启时发生冲突，因此我们先将其关闭。
 
-![](images\getting_started\close_anti_aliasing.png)
+![](images/getting_started/close_anti_aliasing.png)
 
 ### 加载模型和场景
 
 在这一步我们就可以把我们想要渲染的模型和场景导入MikuMikuDance了。
 
-![](images\getting_started\import_model.png)
+![](images/getting_started/import_model.png)
 
 直接将pmx文件拖入MikuMikuDance即可完成导入
 
@@ -72,7 +72,7 @@ Ray-MMD 是一个为 MikuMikuDance开发的实时渲染特效工具集， 该渲
 
 我们需要在Ray-MMD面板中完成参数配置，才能正确显示整个场景。
 
-![](images\getting_started\open_mmeffect.png)
+![](images/getting_started/open_mmeffect.png)
 
 点击右上角的MMEffect按钮展开下拉框。
 
@@ -82,31 +82,31 @@ Ray-MMD 是一个为 MikuMikuDance开发的实时渲染特效工具集， 该渲
 
 点击Effect Mapping按钮进入Ray-MMD参数面板。
 
-![](images\getting_started\effect_mapping.png)
+![](images/getting_started/effect_mapping.png)
 
 面板如下图所示：
 
-![](images\getting_started\map_effect_file_panel.png)
+![](images/getting_started/map_effect_file_panel.png)
 
 面板每个参数的详细解释参照 -- 。
 
 首先我们需要在Main面板中为每个pmx对象分配main.fx，双击Effect File栏目下的(None)即可打开文件选择对话框，从中选择Ray-MMD目录下`Main/main.fx`文件即可。分配完后如图所示：
 
-![](images\getting_started\assign_main_fx.png)
+![](images/getting_started/assign_main_fx.png)
 
-![](images\getting_started\after_assign_main.png)
+![](images/getting_started/after_assign_main.png)
 
 但我们的模型还是很黑，这是因为缺失环境光。接下来为我们的场景添加环境光。
 
-![envlight_panel](images\getting_started\envlight_panel.png)
+![envlight_panel](images/getting_started/envlight_panel.png)
 
 点击EnvLightMap面板后，为天空球Sky with box选择Effect File。例如此处我们选择`Skybox/Sky Hemisphere/Sky with lightning.pmx`
 
-![envlight_loaded](images\getting_started\envlight_loaded.png)
+![envlight_loaded](images/getting_started/envlight_loaded.png)
 
 最后我们得到这样的一个结果：
 
-![after_assign_envlight](images\getting_started\after_assign_envlight.png)
+![after_assign_envlight](images/getting_started/after_assign_envlight.png)
 
 ## 尾声
 

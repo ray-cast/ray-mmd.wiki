@@ -10,8 +10,8 @@
 在wiki中，主要包含三部分内容：
 
 - 新手教程
-  - [入门教程](tutorial-getting-startedl)
-  - 进阶教程
+  - [入门教程](tutorial/入门教程)
+  - [进阶教程](tutorial/进阶教程)
 - 用户手册
   - [基础](manual-basic)
   - 特效解释

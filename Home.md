@@ -3,6 +3,6 @@
 欢迎使用 Ray-MMD, 这是一个功能强大的为 mikumikudance 打造的基于物理的渲染库。
 Welcome to the Ray-MMD wiki! Ray-MMD is a powerful physics-based rendering library for MikuMikuDance.
 
-[English](en-US/Preface.md)
+[English](en-US/Preface)
 
-[中文文档](zh-CN/Preface.md)
+[中文文档](zh-CN/Preface)

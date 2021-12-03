@@ -1,5 +1,3 @@
-###### 　　[English](1.0-config) &nbsp; [中文文档](1.0-配置文件)
-
 Sun Light
 ------------
   * Sun light is also called `main light`, you can disable the `SUN_LIGHT_ENABLE` if you don't want it, disable can run so faster

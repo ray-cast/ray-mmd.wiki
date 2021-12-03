@@ -1,5 +1,3 @@
-###### 　　[English](4.0-Materials) &nbsp; [中文文档](4.0-材质描述)
-
 　　This document is designed to help those who wanted to quickly get up to speed in `Ray-MMD`, the PBR (physically-based-rendering) is a rendering pipeline around the physics that has rapidly gained popularity, so the first thing you need to know what is the PBR term.
 
 　　There are three forms of PBR's material (physically-based material), we'll be present the **albedo**/**smoothness**/**metalness** pipeline, and not the **albedo**/**roughness**/**metalness**, because of the **roughness** does not be easy to understand and to use, and not the **diffuse**/**specular**/**gloss** pipeline, because it's not PBR's term, and then i'll go over all of the entries commonly used in `Ray-MMD` and also attach links to the wiki for more details.

@@ -6,4 +6,8 @@ Welcome to the Ray-MMD wiki! Ray-MMD is a powerful physics-based rendering libra
 
 [中文文档](前言)
 
+[中文文檔](引言)
+
 [English](Preface)
+
+[ドキュメント](前書き)

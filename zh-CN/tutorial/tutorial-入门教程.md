@@ -1,4 +1,4 @@
-###### 　　[English](tutorial-basic-tutorial) &nbsp; [中文文档](tutorial-入门教程)
+###### 　　[English](tutorial-getting-started) &nbsp; [中文文档](tutorial-入门教程)
 # 快速入门
 
 ## 认识Ray-MMD

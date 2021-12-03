@@ -9,3 +9,6 @@ Ray-MMD is not an off-the-shelf effects library and you may need to make some ad
 Ray-MMD is not complicated, at least from the point of view of users. I hope that you understand the basic usage by reading this article. This article is only a basic tutorial of Ray-MMD. To go further into Ray-MMD, you need to refer to the other parts of the documents.
 
 Ray-MMD, like other rendering engines, is a linear color space rendering library that works in the high dynamic range, so you may need to understand the meaning of **dynamic range**, as well as the sRGB gamut and Gamma correction. This knowledge may help you understand this and some other rendering engines better.
+
+Framework
+---------------

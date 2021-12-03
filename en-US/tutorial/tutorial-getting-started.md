@@ -1,11 +1,11 @@
-###### 　　[English](tutorial-basic-tutorial) &nbsp; [中文文档](tutorial-入门教程)
-# Quick start
+###### 　　[English](tutorial-getting-started) &nbsp; [中文文档](tutorial-入门教程)
+# Getting Started
 
-## Meet Ray-MMD
+## Before the Tutorial
 
-Reading this tutorial does not require you to master any Ray-MMD knowledge in advance.
+This tutorial does not assume any existing Ray-MMD knowledge.
 
-We will teach you how to render a picture you like in this tutorial. You will learn the basics of how to install and use Ray-MMD in this tutorial. After mastering this knowledge, you will have a deeper understanding of Ray-MMD.
+We will teach you how to render a picture with MikuMikuDance and Ray-MMD in this tutorial. You will learn the basics of how to install and use Ray-MMD in this tutorial. After mastering this knowledge, you will have a deeper understanding of Ray-MMD.
 
 ```markdown
 hint

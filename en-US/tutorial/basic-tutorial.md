@@ -117,8 +117,8 @@ Please refer to the advanced tutorial and other documents for the implementation
 
 ## Thanks
 
-Tribute to Yu Higuchi, the developer of MikuMikuDance
+Thanks Yu Higuchi, the developer of MikuMikuDance, for the great work of creating MikuMikuDance.
 
-The model in this article comes from Kagamine Len_10th_v1.0 of YYB
+The model in this tutorial comes from Kagamine Len_10th_v1.0 of YYB
 
-Thanks to M.Liang's excellent introductory tutorial for inspiration [nagongze](https://hackmd.io/@nagongze/MMDtutorials/https%3A%2F%2Fhackmd.io%2F%40nagongze%2Fr1ZFyqLIY)
+Thanks to M.Liang's excellent tutorial for inspiration [nagongze](https://www.yuque.com/nagongze/mmd_tutorials/mrczz6)

@@ -15,6 +15,10 @@ Welcome to the Ray-MMD wiki! Ray-MMD is a powerful physics-based rendering libra
 
 [ドキュメント](前書き)
 
+## News
+
+[News of Ray-MMD](News)
+
 
 ## Contribution
 If you would like to contribute to the wiki of Ray-MMD, please contact us. We welcome any contribution, whether it is error correction, supplement or translation.
